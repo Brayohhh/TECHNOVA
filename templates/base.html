@@ -1,0 +1,50 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}TECHNOVA | Innovate. Connect. Transform.{% endblock %}</title>
+
+    <meta name="description" content="TECHNOVA - Tech and Digital Innovation Society.">
+    <meta name="theme-color" content="#0b1120">
+
+    <!-- Local Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="{% static 'vendor/bootstrap/css/bootstrap.min.css' %}">
+
+    <!-- Local Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="{% static 'vendor/bootstrap-icons/bootstrap-icons.min.css' %}">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+          href="{% static 'images/technova.svg' %}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+    {% include 'includes/navbar.html' %}
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    {% include 'includes/footer.html' %}
+
+    <!-- Local Bootstrap JavaScript -->
+    <script src="{% static 'vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+</html>
